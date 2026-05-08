@@ -45,7 +45,7 @@
     "@radix-ui/react-tooltip": "^1.1.6",
     "ai": "^4.1.61",
     "autoprefixer": "^10.4.20",
-    "axios": "^1.13.5",
+    "axios": "^1.16.0",
     "chart.js": "^4.4.8",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
